@@ -1,1 +1,1 @@
-Welcome to the JM_API_Node wiki!
+Welcome to the JM API Node Boilerplate wiki!
