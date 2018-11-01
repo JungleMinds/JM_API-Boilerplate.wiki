@@ -20,3 +20,6 @@ Even though “action causes reaction” statement is correct, it doesn’t real
 
 For this to explain it’s useful to be aware of the “big picture” upfront:
 ![big picture diagram components](https://docs.google.com/drawings/d/e/2PACX-1vS3BEYLVrsrNufyp8UhfJ43KNi_QFs8J95C49A4PVud7ZcqnAJF9NLjy91RVts1kEN4eCuqpVMrUjKr/pub?w=960&amp;h=720)
+
+But with so many components in the system, it can be difficult to “see the forest for the trees”.
+
