@@ -23,3 +23,4 @@ For this to explain it’s useful to be aware of the “big picture” upfront:
 
 But with so many components in the system, it can be difficult to “see the forest for the trees”.
 
+![Onion architecture](https://docs.google.com/drawings/d/e/2PACX-1vSSs_mGkNqVsoNvyWcJK5zO0KZlaoJH5JGkFkxu-cY7yO0PDK-NNq4RRDXXLGYAUO2AHFfzboqAtA47/pub?w=960&h=720)
