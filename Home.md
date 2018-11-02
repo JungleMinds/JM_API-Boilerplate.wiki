@@ -24,3 +24,9 @@ For this to explain it’s useful to be aware of the “big picture” upfront:
 But with so many components in the system, it can be difficult to “see the forest for the trees”.
 
 ![Onion architecture](https://docs.google.com/drawings/d/e/2PACX-1vSSs_mGkNqVsoNvyWcJK5zO0KZlaoJH5JGkFkxu-cY7yO0PDK-NNq4RRDXXLGYAUO2AHFfzboqAtA47/pub?w=960&h=720)
+
+This architecture divides the software into layers using a simple rule: **outer layers can depend on lower layers, but no code in the lower layer can depend on any code in the outer layer**.
+
+* At the heart of the architecture is a domain model (containing business rules), implemented using only pure functions (easy to test)
+* Command handlers can use a domain model and communicate with the outside world only by using injected repository which implements repository interface (easy to mock)
+* The outermost layer has access to all inner layers. It provides the implementation of repository interfaces, entrypoints to the system (REST API), connection to the database (Event store) and similar.
