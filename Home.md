@@ -33,5 +33,5 @@ This architecture divides the software into layers using a simple rule: **outer 
 
 ### Directory structure:
 
-![directory structure](https://docs.google.com/drawings/d/e/2PACX-1vQ9CWV6PN6pqHAJV57BWVAKeal3zygJ7N9WyXF7bHlO6cyR-QZaneOJVjx9hcIBzzyyQvGQbZElUFdE/pub?w=172&h=312)
+![directory structure](https://docs.google.com/drawings/d/e/2PACX-1vQ9CWV6PN6pqHAJV57BWVAKeal3zygJ7N9WyXF7bHlO6cyR-QZaneOJVjx9hcIBzzyyQvGQbZElUFdE/pub?w=345&h=624)
 
