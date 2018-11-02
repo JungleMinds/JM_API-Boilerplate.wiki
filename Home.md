@@ -30,3 +30,8 @@ This architecture divides the software into layers using a simple rule: **outer 
 * At the heart of the architecture is a domain model (containing business rules), implemented using only pure functions (easy to test)
 * Command handlers can use a domain model and communicate with the outside world only by using injected repository which implements repository interface (easy to mock)
 * The outermost layer has access to all inner layers. It provides the implementation of repository interfaces, entrypoints to the system (REST API), connection to the database (Event store) and similar.
+
+### Directory structure:
+
+![directory structure](https://docs.google.com/drawings/d/e/2PACX-1vQ9CWV6PN6pqHAJV57BWVAKeal3zygJ7N9WyXF7bHlO6cyR-QZaneOJVjx9hcIBzzyyQvGQbZElUFdE/pub?w=172&h=312)
+
